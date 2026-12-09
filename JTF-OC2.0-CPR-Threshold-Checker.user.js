@@ -774,7 +774,7 @@
             banner.className = 'oc-joined-banner';
             titleElement.insertAdjacentElement('afterend', banner);
         }
-        setText(banner, `✅ YOU HAVE JOINED THIS OC\nRecommendations paused`);
+        setText(banner, `✅ OC Joined\nRecommendations paused`);
         setStyles(banner, {
             color: '#d8f3dc',
             background: 'rgba(45, 85, 45, 0.24)',
